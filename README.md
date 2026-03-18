@@ -72,3 +72,13 @@ pytest tests/test_add_to_cart.py -v --html=report.html
 
  ## View the HTML report
 Open report.html in any browser to see detailed test results, including screenshots captured during failures.
+
+
+
+
+## ⚠️ Known Limitations
+
+The demo site [demo.opencart.com](https://demo.opencart.com/) exhibits the following behaviors that may affect test execution:
+
+- **Product stock status** – The iPhone product page (https://demo.opencart.com/en-gb/product/iphone) clearly shows **"Availability: Out Of Stock"**. This explains several test behaviors:
+  
